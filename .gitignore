@@ -1,0 +1,11 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated builds
+node_modules/
+dist/
+build/
+.firebase/
+.vercel/
